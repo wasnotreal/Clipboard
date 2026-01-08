@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: hsl(0 0% 10%);
+  --color-foreground: hsl(0 0% 95%);
+  --color-card: hsl(0 0% 14%);
+  --color-primary: hsl(0 0% 100%);
+  --color-border: hsl(0 0% 20%);
+  
+  --color-cat-code: #3b82f6;    /* Blue */
+  --color-cat-url: #22c55e;     /* Green */
+  --color-cat-text: #f3f4f6;    /* White */
+  --color-cat-cmd: #a855f7;     /* Purple */
+  --color-cat-cred: #ef4444;    /* Red */
+  --color-cat-other: #f97316;   /* Orange */
+}
+
+.border-l-cat-code { border-left: 6px solid var(--color-cat-code) !important; }
+.border-l-cat-url { border-left: 6px solid var(--color-cat-url) !important; }
+.border-l-cat-cmd { border-left: 6px solid var(--color-cat-cmd) !important; }
+.border-l-cat-cred { border-left: 6px solid var(--color-cat-cred) !important; }
+.border-l-cat-other { border-left: 6px solid var(--color-cat-other) !important; }
+
+
+.bg-card { @apply bg-[hsl(0_0%_14%)]; }
+.text-muted-foreground { @apply text-[hsl(0_0%_60%)]; }
+.text-primary { @apply text-[hsl(0_0%_100%)]; }
+.text-destructive { @apply text-[#ef4444]; }
+.hover\:text-destructive:hover { @apply text-[#ef4444]; }

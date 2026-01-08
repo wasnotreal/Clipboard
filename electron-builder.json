@@ -1,0 +1,38 @@
+{
+  "appId": "com.isnotreal.clipboard",
+  "productName": "Clipboard",
+  "copyright": "Copyright © 2026 isnotreal",
+  "directories": {
+    "buildResources": "electron/assets",
+    "output": "dist_electron"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "server/**/*",
+    "watcher/**/*",
+    "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
+    "!**/node_modules/.bin",
+    "!**/*.{map,ts,tsx}"
+  ],
+  "extraResources": [
+    {
+      "from": "assets/",
+      "to": "assets",
+      "filter": ["**/*"]
+    }
+  ],
+  "linux": {
+    "target": ["AppImage", "deb"],
+    "category": "Utility",
+    "icon": "electron/assets/icon-512.png",
+    "desktop": {
+      "entry": {
+        "Name": "Clipboard",
+        "Comment": "Smart Linux Clipboard Manager",
+        "Categories": "Utility;Clipboard;",
+        "StartupWMClass": "Clipboard"
+      }
+    }
+  }
+}
