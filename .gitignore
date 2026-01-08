@@ -3,4 +3,5 @@ dist/
 dist_electron/
 .env
 *.log
-.DS_Store
+.DS_Store > .gitignore
+
